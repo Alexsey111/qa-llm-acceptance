@@ -42,7 +42,7 @@
     projects/openclaw-orders-agent/defects/DEF-021.md  P1: автоматизация по входу не сработала
                                                         ни разу (0 из 10 запусков)
     projects/legal-bot/runs/2026-11-02/run_report.md    прогон на коммите d1ec624
-    REPORT.md                                           сводка трёх проходов
+    REPORT.md                                           сводка четырёх проходов
 
 ## Структура
 
