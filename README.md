@@ -64,7 +64,8 @@
                                            автоматизация без источника данных
       runs/2026-11-02/                     сырые ответы 12 шагов: health, test, queue, summary
 
-    projects/career-copilot/defects/       DEF-007: тесты не собираются без Postgres
+    projects/career-copilot/defects/       DEF-007: тесты не собираются без Postgres;
+                                           проверялась копия, отставшая от origin на 69 коммитов
     projects/marketscope/defects/          DEF-008: README описывает тесты, которых нет
     projects/secure-tunnel/defects/        DEF-010: описание crypto в README ≠ реализация
 
